@@ -76,7 +76,7 @@ public class problemF {
             pw.println(-1);
         } else {
             for(int i = 0; i < ans.length; i++){
-                pw.print(ans[i] + " ");
+                pw.print(ans[i]);
             }
         }
 
